@@ -1,0 +1,182 @@
+[
+ {
+  "case": "orig: RA rand-init FD-BFGS",
+  "q": 4,
+  "params": 20,
+  "evals": 4557,
+  "wall": 0.22,
+  "eps_E": 1.5665045828968808e-11,
+  "eps_x": 9.339143826702842e-07,
+  "infid": 8.717471189356729e-13
+ },
+ {
+  "case": "RA rand-init adjoint-BFGS best/5",
+  "q": 4,
+  "params": 20,
+  "evals": 337,
+  "wall": 0.05,
+  "eps_E": 0.0,
+  "eps_x": 2.9743617616122036e-09,
+  "infid": -8.881784197001252e-16
+ },
+ {
+  "case": "brick L=2 id-init adjoint-BFGS",
+  "q": 4,
+  "params": 22,
+  "evals": 63,
+  "wall": 0.01,
+  "eps_E": 0.0010911104220155824,
+  "eps_x": 0.010078651104427192,
+  "infid": 0.00010139315475743427
+ },
+ {
+  "case": "brick L=4 id-init adjoint-BFGS",
+  "q": 4,
+  "params": 40,
+  "evals": 249,
+  "wall": 0.06,
+  "eps_E": 1.8647976083244618e-16,
+  "eps_x": 2.3715573782189564e-09,
+  "infid": 0.0
+ },
+ {
+  "case": "brick L=4 interleaved",
+  "q": 4,
+  "params": 40,
+  "evals": 256,
+  "wall": 0.06,
+  "eps_E": 0.0,
+  "eps_x": 2.763159112029125e-09,
+  "infid": 0.0
+ },
+ {
+  "case": "brick L=4 Rotosolve-ratio",
+  "q": 4,
+  "params": 40,
+  "evals": 7260,
+  "wall": 0.51,
+  "eps_E": 0.0010580157078346059,
+  "eps_x": 0.009874241962215998,
+  "infid": 9.733092219521566e-05
+ },
+ {
+  "case": "orig: RA rand-init FD-BFGS",
+  "q": 6,
+  "params": 42,
+  "evals": 49676,
+  "wall": 4.46,
+  "eps_E": 1.2034919754015307e-05,
+  "eps_x": 0.0005045514982852827,
+  "infid": 2.5457017804875193e-07
+ },
+ {
+  "case": "RA rand-init adjoint-BFGS best/5",
+  "q": 6,
+  "params": 42,
+  "evals": 4276,
+  "wall": 1.23,
+  "eps_E": 5.0089240641707015e-05,
+  "eps_x": 0.001025201752120429,
+  "infid": 1.050803482671725e-06
+ },
+ {
+  "case": "brick L=2 id-init adjoint-BFGS",
+  "q": 6,
+  "params": 36,
+  "evals": 108,
+  "wall": 0.03,
+  "eps_E": 0.0013324950548700973,
+  "eps_x": 0.010109424604243808,
+  "infid": 0.0001020106343874172
+ },
+ {
+  "case": "brick L=4 id-init adjoint-BFGS",
+  "q": 6,
+  "params": 66,
+  "evals": 4164,
+  "wall": 1.79,
+  "eps_E": 0.00012123699641998644,
+  "eps_x": 0.0022868163940206,
+  "infid": 5.2274749122727115e-06
+ },
+ {
+  "case": "brick L=4 interleaved",
+  "q": 6,
+  "params": 66,
+  "evals": 2689,
+  "wall": 1.12,
+  "eps_E": 0.01015508010829317,
+  "eps_x": 0.01673980886878795,
+  "infid": 0.00017944078672560426
+ },
+ {
+  "case": "brick L=4 Rotosolve-ratio",
+  "q": 6,
+  "params": 66,
+  "evals": 11940,
+  "wall": 1.43,
+  "eps_E": 0.0012141523588847002,
+  "eps_x": 0.009487171130003812,
+  "infid": 8.985370661307446e-05
+ },
+ {
+  "case": "orig: RA rand-init FD-BFGS",
+  "q": 8,
+  "params": 72,
+  "evals": 74691,
+  "wall": 13.05,
+  "eps_E": 0.0007424526516480293,
+  "eps_x": 0.004729145302769905,
+  "infid": 2.2065038881025067e-05
+ },
+ {
+  "case": "RA rand-init adjoint-BFGS best/5",
+  "q": 8,
+  "params": 72,
+  "evals": 4119,
+  "wall": 2.28,
+  "eps_E": 0.000949836832501101,
+  "eps_x": 0.007613596944866402,
+  "infid": 5.740013869026672e-05
+ },
+ {
+  "case": "brick L=2 id-init adjoint-BFGS",
+  "q": 8,
+  "params": 50,
+  "evals": 4346,
+  "wall": 1.63,
+  "eps_E": 0.3673305650458718,
+  "eps_x": 0.35873939966691637,
+  "infid": 0.011762446525755865
+ },
+ {
+  "case": "brick L=4 id-init adjoint-BFGS",
+  "q": 8,
+  "params": 92,
+  "evals": 4106,
+  "wall": 2.65,
+  "eps_E": 0.0010295390441882005,
+  "eps_x": 0.008820843082376415,
+  "infid": 7.768297191845797e-05
+ },
+ {
+  "case": "brick L=4 interleaved",
+  "q": 8,
+  "params": 92,
+  "evals": 4125,
+  "wall": 2.65,
+  "eps_E": 0.07549773232603137,
+  "eps_x": 0.08196976510016946,
+  "infid": 0.0021482715157361554
+ },
+ {
+  "case": "brick L=4 Rotosolve-ratio",
+  "q": 8,
+  "params": 92,
+  "evals": 16620,
+  "wall": 2.9,
+  "eps_E": 0.056679618954155735,
+  "eps_x": 0.06153439807621892,
+  "infid": 0.0017353167514118084
+ }
+]

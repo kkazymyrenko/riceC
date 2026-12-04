@@ -1,0 +1,67 @@
+[
+ {
+  "qubits": 2,
+  "kappa": 5.82842712474619,
+  "d": 1.2571428571083292,
+  "p": 0.8642857142619758,
+  "circuits_new": 3,
+  "pauli_terms": 5,
+  "qwc_groups": 2,
+  "relstd_d_squared": 0.011659328640545615,
+  "relstd_d_cancel": 0.011659328640545617,
+  "relstd_p": 0.003853422350945039,
+  "relstd_E_squared": 0.012312888139825595
+ },
+ {
+  "qubits": 4,
+  "kappa": 25.274142369088164,
+  "d": 0.32300158929959377,
+  "p": 0.7692069098118075,
+  "circuits_new": 4,
+  "pauli_terms": 11,
+  "qwc_groups": 3,
+  "relstd_d_squared": 0.023752322893297838,
+  "relstd_d_cancel": 0.037883065065369835,
+  "relstd_p": 0.005271145514734498,
+  "relstd_E_squared": 0.02431458598992119
+ },
+ {
+  "qubits": 6,
+  "kappa": 103.08686891981765,
+  "d": 0.0807236532243009,
+  "p": 0.737047942056571,
+  "circuits_new": 5,
+  "pauli_terms": 23,
+  "qwc_groups": 5,
+  "relstd_d_squared": 0.050628113960995945,
+  "relstd_d_cancel": 0.14138763558473433,
+  "relstd_p": 0.00566436865001304,
+  "relstd_E_squared": 0.05143589298638026
+ },
+ {
+  "qubits": 8,
+  "kappa": 414.3450622319007,
+  "d": 0.02015921803845551,
+  "p": 0.7273750384808669,
+  "circuits_new": 6,
+  "pauli_terms": 47,
+  "qwc_groups": 9,
+  "relstd_d_squared": 0.09810328203071131,
+  "relstd_d_cancel": 0.5957324444075472,
+  "relstd_p": 0.006346264562997191,
+  "relstd_E_squared": 0.10454149527652655
+ },
+ {
+  "qubits": 10,
+  "kappa": 1659.379646292782,
+  "d": 0.005038836787931322,
+  "p": 0.725189554992342,
+  "circuits_new": 7,
+  "pauli_terms": 95,
+  "qwc_groups": 17,
+  "relstd_d_squared": 0.19523291446245972,
+  "relstd_d_cancel": 2.456733072224651,
+  "relstd_p": 0.005668210226662987,
+  "relstd_E_squared": 0.2203448270320625
+ }
+]
